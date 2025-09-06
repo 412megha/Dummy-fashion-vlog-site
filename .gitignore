@@ -1,0 +1,307 @@
+# ===== STYLEVOGUE FASHION BLOG .GITIGNORE =====
+
+# ===== NODE.JS =====
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# ===== DEVELOPMENT TOOLS =====
+# VS Code
+.vscode/
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# WebStorm
+.webstorm/
+
+# ===== OPERATING SYSTEMS =====
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ===== BUILD & DISTRIBUTION =====
+# Build directories
+build/
+dist/
+out/
+.next/
+.nuxt/
+
+# Compiled assets
+*.css.map
+*.js.map
+
+# Minified files
+*.min.css
+*.min.js
+
+# ===== IMAGES & MEDIA =====
+# Temporary image files
+*.tmp
+*.temp
+
+# Raw image formats (keep processed versions)
+*.raw
+*.cr2
+*.nef
+*.arw
+*.dng
+
+# Video files (usually too large)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+
+# Audio files
+*.mp3
+*.wav
+*.flac
+*.aac
+
+# ===== CONFIGURATION & SECRETS =====
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# API keys and secrets
+secrets.json
+config.json
+credentials.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== LOGS =====
+# Log files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime logs
+*.log.*
+*.out
+
+# ===== CACHE & TEMPORARY FILES =====
+# Cache directories
+.cache/
+.parcel-cache/
+.sass-cache/
+
+# Temporary folders
+tmp/
+temp/
+.tmp/
+
+# Browser cache
+.eslintcache
+
+# ===== TESTING =====
+# Test coverage
+coverage/
+.coverage
+htmlcov/
+
+# Test results
+test-results/
+junit.xml
+
+# ===== PERFORMANCE & ANALYTICS =====
+# Lighthouse reports
+lighthouse-report.html
+lighthouse-report.json
+
+# Bundle analyzer reports
+bundle-analyzer-report.html
+
+# Performance monitoring
+performance-report.json
+
+# ===== DOCUMENTATION =====
+# Generated documentation
+docs/_build/
+site/
+
+# ===== DEPLOYMENT =====
+# Deployment artifacts
+*.tar.gz
+*.zip
+*.tar
+*.rar
+*.7z
+
+# FTP deployment
+.ftpconfig
+.ftpsync_settings
+
+# Netlify
+.netlify/
+
+# Vercel
+.vercel/
+
+# ===== BACKUP FILES =====
+# Editor backups
+*~
+*.swp
+*.swo
+*#
+.#*
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# ===== PROJECT SPECIFIC =====
+# Custom images (keep placeholders, ignore actual images)
+images/*.jpg
+images/*.jpeg
+images/*.png
+images/*.gif
+images/*.webp
+images/*.svg
+!images/placeholder-*
+!images/icon-*
+!images/logo-*
+
+# User uploads (if implementing file upload)
+uploads/
+user-content/
+
+# Generated stylesheets (if using preprocessors)
+css/compiled/
+scss/compiled/
+
+# Optimized assets
+assets/optimized/
+
+# ===== ANALYTICS & MONITORING =====
+# Google Analytics
+ga-debug.js
+
+# Error tracking
+error-reports/
+crash-reports/
+
+# ===== SECURITY =====
+# SSL certificates
+*.pem
+*.key
+*.crt
+*.cert
+
+# Security scans
+security-report.html
+vulnerability-report.json
+
+# ===== MISC =====
+# Editor directories and files
+.vscode-test
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Local development server
+.local
+
+# PWA
+sw.js
+workbox-*.js
+
+# ===== KEEP THESE FILES =====
+# Important: Files that should NOT be ignored
+!.gitkeep
+!.htaccess
+!.editorconfig
+!.gitattributes
+
+# Placeholder files to keep directory structure
+!images/.gitkeep
+!assets/.gitkeep
+!uploads/.gitkeep
+
+# Configuration templates
+!config.example.js
+!.env.example
+
+# ===== COMMENTS =====
+# This .gitignore is designed for a fashion blog website
+# Modify as needed for your specific requirements
+# Remember to never commit sensitive information like API keys

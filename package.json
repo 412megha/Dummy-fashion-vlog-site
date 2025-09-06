@@ -1,0 +1,149 @@
+{
+  "name": "stylevogue-fashion-blog",
+  "version": "1.0.0",
+  "description": "A modern, responsive fashion blog website built with vanilla HTML, CSS, and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -s",
+    "dev": "npx live-server --port=3000",
+    "build": "echo 'No build process required - vanilla HTML/CSS/JS'",
+    "test": "echo 'No tests specified'",
+    "lint:css": "npx stylelint 'css/**/*.css'",
+    "lint:js": "npx eslint 'js/**/*.js'",
+    "format": "npx prettier --write '**/*.{html,css,js,md}'",
+    "validate-html": "npx html-validate '**/*.html'",
+    "lighthouse": "npx lighthouse http://localhost:3000 --output=html --output-path=./lighthouse-report.html",
+    "optimize-images": "echo 'Add image optimization script here'",
+    "deploy": "echo 'Add deployment script here'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/stylevogue-fashion-blog.git"
+  },
+  "keywords": [
+    "fashion",
+    "blog",
+    "website",
+    "responsive",
+    "vanilla-js",
+    "html5",
+    "css3",
+    "javascript",
+    "frontend",
+    "web-development",
+    "modern-web",
+    "accessibility",
+    "seo",
+    "performance"
+  ],
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "url": "https://yourwebsite.com"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/stylevogue-fashion-blog/issues"
+  },
+  "homepage": "https://github.com/yourusername/stylevogue-fashion-blog#readme",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "devDependencies": {
+    "@html-validate/cli": "^8.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "lighthouse": "^11.0.0",
+    "live-server": "^1.2.2",
+    "prettier": "^3.0.0",
+    "serve": "^14.0.0",
+    "stylelint": "^15.0.0",
+    "stylelint-config-standard": "^34.0.0"
+  },
+  "dependencies": {},
+  "config": {
+    "port": 3000,
+    "host": "localhost"
+  },
+  "babel": {
+    "presets": [
+      [
+        "@babel/preset-env",
+        {
+          "targets": {
+            "browsers": [
+              "> 1%",
+              "last 2 versions"
+            ]
+          }
+        }
+      ]
+    ]
+  },
+  "eslintConfig": {
+    "env": {
+      "browser": true,
+      "es6": true
+    },
+    "extends": [
+      "eslint:recommended",
+      "prettier"
+    ],
+    "globals": {
+      "AppConfig": "readonly",
+      "Storage": "readonly",
+      "trackEvent": "readonly",
+      "logDebug": "readonly",
+      "handleError": "readonly",
+      "showNotification": "readonly"
+    },
+    "parserOptions": {
+      "ecmaVersion": 2020,
+      "sourceType": "module"
+    },
+    "rules": {
+      "no-console": "warn",
+      "no-unused-vars": "error",
+      "prefer-const": "error",
+      "no-var": "error"
+    }
+  },
+  "stylelint": {
+    "extends": "stylelint-config-standard",
+    "rules": {
+      "selector-class-pattern": "^[a-z][a-zA-Z0-9-]*$",
+      "property-no-vendor-prefix": null,
+      "value-no-vendor-prefix": null
+    }
+  },
+  "prettier": {
+    "semi": true,
+    "trailingComma": "es5",
+    "singleQuote": true,
+    "printWidth": 80,
+    "tabWidth": 2,
+    "useTabs": false
+  },
+  "lighthouse": {
+    "ci": {
+      "collect": {
+        "numberOfRuns": 3
+      },
+      "assert": {
+        "assertions": {
+          "categories:performance": ["error", {"minScore": 0.9}],
+          "categories:accessibility": ["error", {"minScore": 0.9}],
+          "categories:best-practices": ["error", {"minScore": 0.9}],
+          "categories:seo": ["error", {"minScore": 0.9}]
+        }
+      }
+    }
+}
+}

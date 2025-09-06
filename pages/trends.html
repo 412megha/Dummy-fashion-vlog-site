@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Fashion Trends - StyleVogue</title>
+    <meta name="description" content="Stay updated with the latest fashion trends, seasonal styles, and upcoming fashion movements in 2025.">
+    <meta name="keywords" content="fashion trends, 2025 fashion, style trends, seasonal fashion, fashion forecast">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Latest Fashion Trends - StyleVogue">
+    <meta property="og:description" content="Discover the hottest fashion trends of 2025">
+    <meta property="og:type" content="website">
+    
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <a href="../index.html">StyleVogue</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="trends.html" class="active">Trends</a></li>
+                <li><a href="style-guide.html">Style</a></li>
+                <li><a href="beauty.html">Beauty</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <nav aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="../index.html">Home</a></li>
+                    <li aria-current="page">Trends</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Fashion Trends 2025</h1>
+            <p class="page-subtitle">Discover the latest fashion movements shaping the industry</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All Trends</button>
+                <button class="filter-btn" data-filter="spring">Spring 2025</button>
+                <button class="filter-btn" data-filter="summer">Summer 2025</button>
+                <button class="filter-btn" data-filter="sustainable">Sustainable</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
+                <button class="filter-btn" data-filter="colors">Colors</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Now Section -->
+    <section class="trending-now">
+        <div class="container">
+            <h2 class="section-title">Trending Now</h2>
+            <div class="trending-grid">
+                <article class="trend-card featured" data-category="spring">
+                    <div class="trend-image">
+                        <img src="../images/oversized-blazers.jpg" alt="Oversized Blazers Trend" 
+                             onerror="this.parentNode.innerHTML='<span>Oversized Blazers</span>'">
+                        <div class="trend-badge">Hot Trend</div>
+                    </div>
+                    <div class="trend-content">
+                        <span class="trend-category">Spring 2025</span>
+                        <h3>Oversized Blazers Take Center Stage</h3>
+                        <p>Power dressing gets a modern twist with structured shoulders and bold silhouettes dominating runways worldwide.</p>
+                        <div class="trend-stats">
+                            <span class="trend-popularity">
+                                <i class="fas fa-fire"></i> 95% Popular
+                            </span>
+                            <span class="trend-date">March 2025</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="trend-card" data-category="colors">
+                    <div class="trend-image">
+                        <img src="../images/neon-accents.jpg" alt="Neon Color Trend" 
+                             onerror="this.parentNode.innerHTML='<span>Neon Accents</span>'">
+                    </div>
+                    <div class="trend-content">
+                        <span class="trend-category">Colors</span>
+                        <h3>Electric Neon Accents</h3>
+                        <p>Bright neon pops are making statements in accessories and accent pieces.</p>
+                        <div class="trend-stats">
+                            <span class="trend-popularity">
+                                <i class="fas fa-fire"></i> 89% Popular
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="trend-card" data-category="sustainable">
+                    <div class="trend-image">
+                        <img src="../images/upcycled-fashion.jpg" alt="Upcycled Fashion" 
+                             onerror="this.parentNode.innerHTML='<span>Upcycled Fashion</span>'">
+                    </div>
+                    <div class="trend-content">
+                        <span class="trend-category">Sustainable</span>
+                        <h3>Upcycled & Vintage Revival</h3>
+                        <p>Conscious fashion choices are driving the popularity of reimagined vintage pieces.</p>
+                        <div class="trend-stats">
+                            <span class="trend-popularity">
+                                <i class="fas fa-leaf"></i> Eco-Friendly
+                            </span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seasonal Trends -->
+    <section class="seasonal-trends">
+        <div class="container">
+            <h2 class="section-title">Seasonal Forecast</h2>
+            
+            <div class="season-tabs">
+                <button class="season-tab active" data-season="spring">Spring</button>
+                <button class="season-tab" data-season="summer">Summer</button>
+                <button class="season-tab" data-season="fall">Fall Preview</button>
+            </div>
+
+            <div class="season-content active" id="spring-content">
+                <div class="season-overview">
+                    <h3>Spring 2025 Trends</h3>
+                    <p>This spring brings a perfect balance of comfort and sophistication with sustainable materials taking the spotlight.</p>
+                </div>
+                
+                <div class="trends-list">
+                    <div class="trend-item">
+                        <div class="trend-icon">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <div class="trend-info">
+                            <h4>Cropped Cardigans</h4>
+                            <p>Perfect layering pieces for transitional weather</p>
+                        </div>
+                        <div class="trend-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="trend-item">
+                        <div class="trend-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="trend-info">
+                            <h4>Pastel Power</h4>
+                            <p>Soft lilacs, mint greens, and butter yellows</p>
+                        </div>
+                        <div class="trend-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="trend-item">
+                        <div class="trend-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <div class="trend-info">
+                            <h4>Statement Jewelry</h4>
+                            <p>Bold, architectural pieces that make an impact</p>
+                        </div>
+                        <div class="trend-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="season-content" id="summer-content">
+                <div class="season-overview">
+                    <h3>Summer 2025 Trends</h3>
+                    <p>Summer fashion embraces breathable fabrics, vibrant colors, and effortless silhouettes perfect for warm weather adventures.</p>
+                </div>
+                
+                <div class="trends-list">
+                    <div class="trend-item">
+                        <div class="trend-icon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <div class="trend-info">
+                            <h4>Linen Everything</h4>
+                            <p>Breathable comfort meets effortless style</p>
+                        </div>
+                        <div class="trend-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fashion Forecast -->
+    <section class="fashion-forecast">
+        <div class="container">
+            <h2 class="section-title">90-Day Fashion Forecast</h2>
+            <div class="forecast-timeline">
+                <div class="forecast-item">
+                    <div class="forecast-date">
+                        <span class="month">Apr</span>
+                        <span class="year">2025</span>
+                    </div>
+                    <div class="forecast-content">
+                        <h4>Spring Transition</h4>
+                        <p>Layering pieces and transitional colors dominate</p>
+                        <div class="forecast-trends">
+                            <span class="trend-tag">Trench Coats</span>
+                            <span class="trend-tag">Light Scarves</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="forecast-item">
+                    <div class="forecast-date">
+                        <span class="month">May</span>
+                        <span class="year">2025</span>
+                    </div>
+                    <div class="forecast-content">
+                        <h4>Floral Renaissance</h4>
+                        <p>Bold botanical prints make a statement</p>
+                        <div class="forecast-trends">
+                            <span class="trend-tag">Maxi Dresses</span>
+                            <span class="trend-tag">Printed Blouses</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="forecast-item">
+                    <div class="forecast-date">
+                        <span class="month">Jun</span>
+                        <span class="year">2025</span>
+                    </div>
+                    <div class="forecast-content">
+                        <h4>Summer Minimalism</h4>
+                        <p>Clean lines and breathable fabrics take over</p>
+                        <div class="forecast-trends">
+                            <span class="trend-tag">Linen Suits</span>
+                            <span class="trend-tag">Simple Silhouettes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trend Influence Section -->
+    <section class="trend-influence">
+        <div class="container">
+            <h2 class="section-title">What's Influencing Fashion</h2>
+            <div class="influence-grid">
+                <div class="influence-card">
+                    <div class="influence-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Sustainability</h3>
+                    <p>Environmental consciousness is reshaping how we think about fashion consumption and production.</p>
+                </div>
+                
+                <div class="influence-card">
+                    <div class="influence-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Social Media</h3>
+                    <p>Platforms like TikTok and Instagram are democratizing fashion and accelerating trend cycles.</p>
+                </div>
+                
+                <div class="influence-card">
+                    <div class="influence-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Global Culture</h3>
+                    <p>Cross-cultural exchange continues to inspire diverse and inclusive fashion movements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About StyleVogue</h3>
+                    <p>Your premier destination for fashion inspiration, trends, and style advice. Stay ahead of the curve with our expert insights.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="trends.html">Latest Trends</a></li>
+                        <li><a href="style-guide.html">Style Guide</a></li>
+                        <li><a href="beauty.html">Beauty Tips</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul class="contact-info">
+                        <li style="color: black;"><i class="fas fa-envelope"></i> info@stylevogue.com</li>
+                        <li style="color: black;"><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li style="color: black;"><i class="fas fa-map-marker-alt"></i> New York, NY 10001</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 StyleVogue. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+    <script src="../js/trends.js"></script>
+</body>
+</html>
